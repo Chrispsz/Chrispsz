@@ -1,8 +1,8 @@
 # Hey, I'm Christovão (Chrispsz) 👋
 
-Systems Analysis & Development student @ IFPB. I build tools that solve my own problems end-to-end — desktop launchers, keyboard drivers, streaming players, Linux distros and game optimizers. Privacy-first (zero telemetry), performance-tuned, interfaces that feel effortless.
+Systems Analysis & Development student @ IFPB. I build tools that solve my own problems end-to-end — desktop launchers, keyboard drivers, Linux distros and game optimizers. Privacy-first (zero telemetry), performance-tuned, interfaces that feel effortless.
 
-- 🔭 **Now**: WebHID drivers in the browser · Media3/ExoPlayer on Android TV · Rust roguelike engine
+- 🔭 **Now**: WebHID drivers in the browser · Rust roguelike engine · PS2 homebrew localization
 - 🧠 **Interests**: reverse engineering, graph algorithms, pixel-perfect UI
 - ⚡ **Stack**: TypeScript · Next.js · Kotlin · Rust · Electron · Bun
 
@@ -18,11 +18,10 @@ Systems Analysis & Development student @ IFPB. I build tools that solve my own p
 | **[OPL Mod PT-BR](https://github.com/Chrispsz/OPL-Mod-PTBR)** | Open PS2 Loader build with embedded PT-BR localization, balanced performance profile and USB defaults. Weekly auto-sync, CI/CD. |
 | **[TurnRush](https://github.com/Chrispsz/turnrush)** | Fast 1v1 tactical roguelike in Rust — chase-combo chains, symmetric draft, Monte Carlo balance. Linux first. |
 | **[Hydra Plus](https://github.com/Chrispsz/hydra-plus)** | Minimalist Hydra Launcher fork with personal Google Drive cloud saves and zero telemetry. |
-| **[Study Hub IFPB](https://github.com/Chrispsz/hub-estudos-ifpb)** | Semester dashboard — official academic agenda, progress tracking, flashcards and an AI PDF tutor. Next.js 16. |
 
 ### 🔒 In development (private)
 
-Sistema Dominus · IPLINKS Player (tv-minimal) · iplinks · **SleepFlex** — ultra-light Android smart alarm
+Sistema Dominus · IPLINKS Player (tv-minimal) · iplinks · NuvioTV fork · Study Hub IFPB · **SleepFlex** — ultra-light Android smart alarm
 
 ---
 
@@ -31,6 +30,6 @@ Sistema Dominus · IPLINKS Player (tv-minimal) · iplinks · **SleepFlex** — u
 <img src="https://github-readme-stats.vercel.app/api?username=Chrispsz&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="150" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chrispsz&layout=compact&hide_border=true&langs_count=8" height="150" alt="Top languages" />
 
-`TypeScript` · `Next.js` · `React` · `Kotlin` · `Rust` · `Electron` · `WebHID` · `ExoPlayer` · `Tailwind` · `Bun`
+`TypeScript` · `Next.js` · `React` · `Kotlin` · `Rust` · `Electron` · `WebHID` · `Tailwind` · `Bun`
 
 </div>
