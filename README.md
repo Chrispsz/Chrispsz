@@ -1,6 +1,4 @@
-# Hey, I'm Christovão (Chrispsz) 👋
-
-Systems Analysis & Development student @ IFPB. I build tools that solve my own problems end-to-end — desktop launchers, keyboard drivers, Linux distros and game optimizers. Privacy-first (zero telemetry), performance-tuned, interfaces that feel effortless.
+Systems Analysis & Development student. I build tools that solve my own problems end-to-end — desktop launchers, keyboard drivers, Linux distros and game optimizers. Privacy-first (zero telemetry), performance-tuned, interfaces that feel effortless.
 
 - 🔭 **Now**: WebHID drivers in the browser · Rust roguelike engine · PS2 homebrew localization
 - 🧠 **Interests**: reverse engineering, graph algorithms, pixel-perfect UI
